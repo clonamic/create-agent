@@ -1,0 +1,20 @@
+{
+  "name": "clonamic-create-agent",
+  "interface": {
+    "displayName": "Clonamic Create Agent"
+  },
+  "plugins": [
+    {
+      "name": "clonamic-create-agent",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

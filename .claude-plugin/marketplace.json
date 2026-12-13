@@ -1,0 +1,14 @@
+{
+  "name": "clonamic-create-agent",
+  "owner": {
+    "name": "Clonamic"
+  },
+  "plugins": [
+    {
+      "name": "clonamic-create-agent",
+      "source": "./",
+      "version": "0.5.0",
+      "description": "Design an agent pipeline with the user as a two-level graph (agents, then steps) in a local web editor, review it objectively, and export implementation-neutral Korean design documents with one explicit /clonamic-create-agent command."
+    }
+  ]
+}
